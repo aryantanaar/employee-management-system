@@ -233,7 +233,6 @@ def main():
         except ValueError as error:
             print("Input problem:", error)
         except Exception as error:
-            # last safety net so the program never crashes in front of the examiner
             print("Something went wrong:", error)
 
         pause()

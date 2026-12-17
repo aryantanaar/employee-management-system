@@ -53,8 +53,4 @@ Note: every person gets their own `data/employees.json`; records are not shared 
 | Exception handling | try/except in manager.py and main.py |
 | Reports | `report()` in manager.py, menu option 7 |
 
-## Possible viva questions
-- Why are variables private? To protect data; it can only change through setters that validate it.
-- What is `super()`? It calls the parent class constructor/method from the child class.
-- Why JSON? Simple, human-readable and supported by Python's built-in `json` module.
-- How is data persistent? Every add/update/delete calls `save()`, and `load()` runs when the program starts.
+
